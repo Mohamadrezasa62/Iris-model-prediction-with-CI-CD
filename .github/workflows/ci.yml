@@ -3,7 +3,7 @@ name: CI - Train and Save the model
 on: 
   push:
     branches: [ main ]
-  pop:
+  pull:
     branches: [ main ]
 
 jobs:
@@ -39,4 +39,3 @@ jobs:
          with:
            name: ml-artifacts-${{ matrix.python }}-${{ github.run_id }}
            path: artifacts
-           
